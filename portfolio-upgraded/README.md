@@ -1,0 +1,1 @@
+Portfolio - Ready to run. Open index.html in a browser. Files organized into css/, js/, images/, assets/.
